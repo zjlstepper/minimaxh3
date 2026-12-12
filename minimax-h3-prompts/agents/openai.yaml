@@ -1,0 +1,17 @@
+interface:
+  display_name: minimax h3 prompts
+  short_description: Write, convert, or check paste-ready MiniMax H3 / Hailuo 3 (海螺
+    H3) video prompts. Use for text-only generation, first or last frames, first-to-last
+    animation, image, video and audio references, recasting, shot matching, video
+    edits or continuations. Includes identity and outfit continuity, multilingual
+    dialogue, lip sync, voice timbre, sound reuse and timed cuts. Trigger on H3 prompts,
+    文生视频, 图生视频, 首尾帧 or 全能参考 in a MiniMax context.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
